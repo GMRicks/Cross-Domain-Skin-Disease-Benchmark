@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1050 330" width="1050" height="330" role="img" aria-labelledby="title desc">
+<title id="title">How the three accuracy leaders ranked across datasets</title>
+<desc id="desc">Ranks among eight models on ISIC 2019, PAD-UFES-20 and the auxiliary set. ResNet-50 ranked first, fourth and third. DermaVision-X ranked third, first and second. OmniNet ranked fifth, second and first.</desc>
+<rect width="1050" height="330" rx="16" fill="#0c1b30"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="34" y="43" fill="#adbed5" font-size="14" font-weight="700" letter-spacing="2.2">ACCURACY RANK</text>
+<text x="300" y="44" font-size="21" font-weight="bold" fill="#edf5ff" text-anchor="middle">ISIC 2019</text>
+<path d="M300 60V288" stroke="#31435a" stroke-dasharray="3 6"/>
+<text x="598" y="44" font-size="21" font-weight="bold" fill="#edf5ff" text-anchor="middle">PAD-UFES-20</text>
+<path d="M598 60V288" stroke="#31435a" stroke-dasharray="3 6"/>
+<text x="895" y="44" font-size="21" font-weight="bold" fill="#edf5ff" text-anchor="middle">Auxiliary</text>
+<path d="M895 60V288" stroke="#31435a" stroke-dasharray="3 6"/>
+<path d="M212 91H984" stroke="#22354d"/>
+<path d="M212 135H984" stroke="#22354d"/>
+<path d="M212 179H984" stroke="#22354d"/>
+<path d="M212 223H984" stroke="#22354d"/>
+<path d="M212 267H984" stroke="#22354d"/>
+<text x="34" y="98" fill="#66C5FF" font-size="20" font-weight="bold">ResNet-50</text>
+<path d="M300 91 C420 91,478 223,598 223 S775 179,895 179" fill="none" stroke="#0c1b30" stroke-width="10"/>
+<path d="M300 91 C420 91,478 223,598 223 S775 179,895 179" fill="none" stroke="#66C5FF" stroke-width="4"/>
+<circle cx="300" cy="91" r="16" fill="#66C5FF" stroke="#0c1b30" stroke-width="3"/>
+<text x="300" y="97" fill="#0c1b30" font-size="17" font-weight="bold" text-anchor="middle">1</text>
+<circle cx="598" cy="223" r="16" fill="#66C5FF" stroke="#0c1b30" stroke-width="3"/>
+<text x="598" y="229" fill="#0c1b30" font-size="17" font-weight="bold" text-anchor="middle">4</text>
+<circle cx="895" cy="179" r="16" fill="#66C5FF" stroke="#0c1b30" stroke-width="3"/>
+<text x="895" y="185" fill="#0c1b30" font-size="17" font-weight="bold" text-anchor="middle">3</text>
+<text x="34" y="186" fill="#5DE7BF" font-size="20" font-weight="bold">DermaVision-X</text>
+<path d="M300 179 C420 179,478 91,598 91 S775 135,895 135" fill="none" stroke="#0c1b30" stroke-width="10"/>
+<path d="M300 179 C420 179,478 91,598 91 S775 135,895 135" fill="none" stroke="#5DE7BF" stroke-width="4"/>
+<circle cx="300" cy="179" r="16" fill="#5DE7BF" stroke="#0c1b30" stroke-width="3"/>
+<text x="300" y="185" fill="#0c1b30" font-size="17" font-weight="bold" text-anchor="middle">3</text>
+<circle cx="598" cy="91" r="16" fill="#5DE7BF" stroke="#0c1b30" stroke-width="3"/>
+<text x="598" y="97" fill="#0c1b30" font-size="17" font-weight="bold" text-anchor="middle">1</text>
+<circle cx="895" cy="135" r="16" fill="#5DE7BF" stroke="#0c1b30" stroke-width="3"/>
+<text x="895" y="141" fill="#0c1b30" font-size="17" font-weight="bold" text-anchor="middle">2</text>
+<text x="34" y="274" fill="#FFC072" font-size="20" font-weight="bold">OmniNet</text>
+<path d="M300 267 C420 267,478 135,598 135 S775 91,895 91" fill="none" stroke="#0c1b30" stroke-width="10"/>
+<path d="M300 267 C420 267,478 135,598 135 S775 91,895 91" fill="none" stroke="#FFC072" stroke-width="4"/>
+<circle cx="300" cy="267" r="16" fill="#FFC072" stroke="#0c1b30" stroke-width="3"/>
+<text x="300" y="273" fill="#0c1b30" font-size="17" font-weight="bold" text-anchor="middle">5</text>
+<circle cx="598" cy="135" r="16" fill="#FFC072" stroke="#0c1b30" stroke-width="3"/>
+<text x="598" y="141" fill="#0c1b30" font-size="17" font-weight="bold" text-anchor="middle">2</text>
+<circle cx="895" cy="91" r="16" fill="#FFC072" stroke="#0c1b30" stroke-width="3"/>
+<text x="895" y="97" fill="#0c1b30" font-size="17" font-weight="bold" text-anchor="middle">1</text>
+<text x="34" y="310" fill="#adbed5" font-size="15">Three dataset leaders shown. Ranks are calculated among all eight models on the original splits.</text>
+</g>
+</svg>
